@@ -1,0 +1,24 @@
+Sample Transcript 1:
+Customer: Hi, I was trying to book a slot yesterday but the payment failed. I've been charged but didn't get any confirmation.
+Agent: I'm sorry to hear about the payment issue. Let me check your account right away.
+Customer: This is really frustrating. I need this appointment urgently.
+Agent: I understand your concern. I can see the payment went through but there was a system glitch. I'll book your slot immediately and send you confirmation.
+Customer: Okay, thank you for resolving this quickly.
+
+---
+
+Sample Transcript 2:
+Customer: Hello, I just wanted to say thank you for the excellent service last week.
+Agent: Thank you so much! We're delighted to hear that.
+Customer: The technician was very professional and fixed the issue perfectly. I'm really impressed.
+Agent: That's wonderful feedback. I'll make sure to pass this along to the team.
+Customer: Definitely will recommend your services to others.
+
+---
+
+Sample Transcript 3:
+Customer: I'm calling about my order status. It was supposed to arrive today.
+Agent: Let me look that up for you. Can you provide your order number?
+Customer: Sure, it's ORD12345.
+Agent: I see your order is currently in transit and should arrive by end of day today.
+Customer: Alright, that works for me. Thanks for checking.

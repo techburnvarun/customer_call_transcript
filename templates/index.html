@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Call Transcript Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Customer Call Transcript Analyzer</h1>
+        
+        <form method="POST" action="/">
+            <div class="form-group">
+                <label for="transcript">Enter Customer Call Transcript:</label>
+                <textarea 
+                    id="transcript" 
+                    name="transcript" 
+                    rows="8" 
+                    placeholder="Paste your customer call transcript here..." 
+                    required>{{ transcript if transcript }}</textarea>
+            </div>
+            
+            <button type="submit">Analyze Transcript</button>
+        </form>
+
+        {% if error %}
+        <div class="error">
+            <strong>Error:</strong> {{ error }}
+        </div>
+        {% endif %}
+
+        {% if summary and sentiment %}
+        <div class="results">
+            <div class="result-item">
+                <h3>Original Transcript:</h3>
+                <p>{{ transcript }}</p>
+            </div>
+            
+            <div class="result-item">
+                <h3>Summary:</h3>
+                <p>{{ summary }}</p>
+            </div>
+            
+            <div class="result-item">
+                <h3>Sentiment:</h3>
+                <p class="sentiment-{{ sentiment.lower() }}">{{ sentiment }}</p>
+            </div>
+            
+            <div class="success">
+                ✓ Results saved to call_analysis.csv
+            </div>
+        </div>
+        {% endif %}
+
+        <div style="margin-top: 30px; padding: 15px; background-color: #e9ecef; border-radius: 5px;">
+            <h4>Sample Transcripts (for testing):</h4>
+            <p><small>You can copy and paste these sample transcripts to test the application:</small></p>
+            <ul style="font-size: 12px;">
+                <li><strong>Negative:</strong> "Hi, I was trying to book a slot yesterday but the payment failed. I've been charged but didn't get any confirmation. This is really frustrating."</li>
+                <li><strong>Positive:</strong> "Hello, I just wanted to say thank you for the excellent service last week. The technician was very professional and I'm really impressed."</li>
+                <li><strong>Neutral:</strong> "I'm calling about my order status. It was supposed to arrive today. Can you check the tracking for me?"</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
